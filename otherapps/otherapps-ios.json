@@ -49,6 +49,14 @@
       "isPromotion": true
     },
     {
+      "name": "Quiet Hues: Coloring Book",
+      "appId": 6841238858,
+      "link": "itms-apps://apps.apple.com/us/app/quiet-hues-coloring-book/id6841238858",
+      "avatar": "https://munapp.pages.dev/resources/Quiet-Hues-app-icon.png",
+      "description": "Relax with a coloring book that has no numbers or timer. Fill or paint each page, then use your finished art as a wallpaper, lock screen, or widget.",
+      "isPromotion": true
+    },
+    {
       "name": "Peek Pod: Moments with Friends",
       "appId": 6777406615,
       "link": "itms-apps://apps.apple.com/us/app/peek-pod-moments-with-friends/id6777406615",
@@ -115,5 +123,5 @@
       "isPromotion": false
     }
   ],
-  "updated": 1793853197
+  "updated": 1796856583
 }
