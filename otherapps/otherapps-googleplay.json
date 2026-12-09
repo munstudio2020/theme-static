@@ -57,6 +57,14 @@
       "isPromotion": true
     },
     {
+      "name": "Quiet Hues: Coloring Book",
+      "appId": "com.luantran.coloringapp.android",
+      "link": "https://play.google.com/store/apps/details?id=com.luantran.coloringapp.android",
+      "avatar": "https://munapp.pages.dev/resources/Quiet-Hues-app-icon.png",
+      "description": "Relax with a coloring book that has no numbers or timer. Fill or paint each page, then use your finished art as a wallpaper, lock screen, or widget.",
+      "isPromotion": true
+    },
+    {
       "name": "Peek Pod: Moments with Friends",
       "appId": "com.luantran.peek.android",
       "link": "https://play.google.com/store/apps/details?id=com.luantran.peek.android",
@@ -121,5 +129,5 @@
       "isPromotion": false
     }
   ],
-  "updated": 1794296014
+  "updated": 1796807501
 }
