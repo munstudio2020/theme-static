@@ -73,6 +73,14 @@
       "isPromotion": false
     },
     {
+      "name": "Night Cam: Flash Film Camera",
+      "appId": "com.luantran.nightcam",
+      "link": "https://apps.samsung.com/appquery/appDetail.as?appId=com.luantran.nightcam&source=GBadge_01_9450795_tag&directOpen=true&ads=ddb0e6f9&nonOrgType=fce692ba",
+      "avatar": "https://munapp.pages.dev/resources/Night-Cam-app-icon.png",
+      "description": "A point and shoot flash camera for after dark. Tap anywhere: it picks the night scene, fires the flash and develops every photo like film.",
+      "isPromotion": true
+    },
+    {
       "name": "Icon Changer - Mun Custom Icon",
       "appId": "com.luantran.customicon",
       "link": "https://apps.samsung.com/appquery/appDetail.as?appId=com.luantran.customicon&source=GBadge_01_8688236_tag&directOpen=true&ads=ddb0e6f9&nonOrgType=fce692ba",
@@ -121,5 +129,5 @@
       "isPromotion": false
     }
   ],
-  "updated": 1796807501
+  "updated": 1797940545
 }

@@ -1,6 +1,15 @@
 {
   "datas": [
     {
+      "name": "Theme Store: widget changer",
+      "appId": 1558427419,
+      "link": "itms-apps://apps.apple.com/us/app/theme-store-widget-changer/id1558427419",
+      "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/51/a5/2051a52b-a0fa-07ce-adae-5cc744870388/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "description": "Full iPhone aesthetic makeover — matching app icons, home and lock wallpapers, and customizable widgets in one guided flow.",
+      "video": "https://pub-83a7022bb29a4f9aabca8c2cea0d3c60.r2.dev/videos/themestore.mp4",
+      "isPromotion": true
+    },
+    {
       "name": "Keydrobe: Cute Keyboard Themes",
       "appId": 6821652622,
       "link": "itms-apps://apps.apple.com/us/app/keydrobe-cute-keyboard-themes/id6821652622",
@@ -74,6 +83,14 @@
       "isPromotion": true
     },
     {
+      "name": "Night Cam: Flash Film Camera",
+      "appId": 6847080556,
+      "link": "itms-apps://apps.apple.com/app/id6847080556",
+      "avatar": "https://munapp.pages.dev/resources/Night-Cam-app-icon.png",
+      "description": "A point and shoot flash camera for after dark. Tap anywhere: it picks the night scene, fires the flash and develops every photo like film.",
+      "isPromotion": true
+    },
+    {
       "name": "Love Widget: Live Couple Pics",
       "appId": 6755095761,
       "link": "itms-apps://apps.apple.com/app/love-widget-couple-day-count/id6755095761",
@@ -87,15 +104,6 @@
       "link": "itms-apps://apps.apple.com/us/app/pillcam-reminder-med-tracker/id6755712718",
       "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/71/9c/b1719c97-37d1-2a22-64d2-a59b04c6f293/AppIcon-0-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
       "description": "Medication reminders with optional photo proof — add your meds, get reliable alerts, and never wonder \"Did I take it?\"",
-      "isPromotion": true
-    },
-    {
-      "name": "Theme Store: widget changer",
-      "appId": 1558427419,
-      "link": "itms-apps://apps.apple.com/us/app/theme-store-widget-changer/id1558427419",
-      "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/51/a5/2051a52b-a0fa-07ce-adae-5cc744870388/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-      "description": "Full iPhone aesthetic makeover — matching app icons, home and lock wallpapers, and customizable widgets in one guided flow.",
-      "video": "https://pub-83a7022bb29a4f9aabca8c2cea0d3c60.r2.dev/videos/themestore.mp4",
       "isPromotion": true
     },
     {
@@ -123,5 +131,5 @@
       "isPromotion": false
     }
   ],
-  "updated": 1796856583
+  "updated": 1797940545
 }

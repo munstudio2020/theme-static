@@ -73,6 +73,14 @@
       "isPromotion": false
     },
     {
+      "name": "Night Cam: Flash Film Camera",
+      "appId": "com.luantran.nightcam",
+      "link": "https://play.google.com/store/apps/details?id=com.luantran.nightcam",
+      "avatar": "https://munapp.pages.dev/resources/Night-Cam-app-icon.png",
+      "description": "A point and shoot flash camera for after dark. Tap anywhere: it picks the night scene, fires the flash and develops every photo like film.",
+      "isPromotion": true
+    },
+    {
       "name": "FairyFace: Watch Face Store",
       "appId": "com.luantran.watchface",
       "link": "https://play.google.com/store/apps/details?id=com.luantran.watchface",
@@ -129,5 +137,5 @@
       "isPromotion": false
     }
   ],
-  "updated": 1796807501
+  "updated": 1797940545
 }
