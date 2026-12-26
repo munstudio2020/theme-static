@@ -41,14 +41,6 @@
       "isPromotion": true
     },
     {
-      "name": "Viking Row: Drum Rhythm Game",
-      "appId": "com.luantran.vikingrow.android",
-      "link": "https://apps.samsung.com/appquery/appDetail.as?appId=com.luantran.vikingrow.android&source=GBadge_01_9142299_tag&directOpen=true&ads=ddb0e6f9&nonOrgType=fce692ba",
-      "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/83/70/1c8370a6-e31c-cd5f-981f-d702dbe1fe63/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "description": "Row to a pounding Norse war-drum beat — your camera reads every stroke and your voice scores every chant. Miss the rhythm four times and the voyage ends.",
-      "isPromotion": true
-    },
-    {
       "name": "Kawaii Jigsaw: Cute Puzzles",
       "appId": "com.luantran.purrfectpieces.android",
       "link": "https://apps.samsung.com/appquery/appDetail.as?appId=com.luantran.purrfectpieces.android&source=GBadge_01_9082163_tag&directOpen=true&ads=ddb0e6f9&nonOrgType=fce692ba",
@@ -65,19 +57,19 @@
       "isPromotion": true
     },
     {
-      "name": "Peek Pod: Moments with Friends",
-      "appId": "com.luantran.peek.android",
-      "link": "https://apps.samsung.com/appquery/appDetail.as?appId=com.luantran.peek.android&source=GBadge_01_9053678_tag&directOpen=true&ads=ddb0e6f9&nonOrgType=fce692ba",
-      "avatar": "https://play-lh.googleusercontent.com/a0nQzMJS4b19E5KhuyJ5dYdPjUFOWinosAJTik5wmv-itCd1cqmfQuEM08k7jxmE8tX20dCwchl0axPtHj3jmA=s512",
-      "description": "Peek Pod puts your closest friends right on your home screen — send photos and videos straight to your pod's widget, no feeds, no likes.",
-      "isPromotion": false
-    },
-    {
       "name": "Night Cam: Flash Film Camera",
       "appId": "com.luantran.nightcam",
       "link": "https://apps.samsung.com/appquery/appDetail.as?appId=com.luantran.nightcam&source=GBadge_01_9450795_tag&directOpen=true&ads=ddb0e6f9&nonOrgType=fce692ba",
       "avatar": "https://munapp.pages.dev/resources/Night-Cam-app-icon.png",
       "description": "A point and shoot flash camera for after dark. Tap anywhere: it picks the night scene, fires the flash and develops every photo like film.",
+      "isPromotion": true
+    },
+    {
+      "name": "Canopy: Plant Care Reminder",
+      "appId": "com.luantran.tree.android",
+      "link": "https://apps.samsung.com/appquery/appDetail.as?appId=com.luantran.tree.android&source=GBadge_01_9464320_tag&directOpen=true&ads=ddb0e6f9&nonOrgType=fce692ba",
+      "avatar": "https://munapp.pages.dev/resources/Canopy-app-icon.png",
+      "description": "Know which plants need water today. Care schedules for every plant, one daily reminder, and a guide to 456 plants for your climate.",
       "isPromotion": true
     },
     {
@@ -127,7 +119,23 @@
       "avatar": "https://play-lh.googleusercontent.com/Jvd862Muo77QQNn7krFKx97jTzV17q501v4-humkbzciij007bCG4l9bVfkH_EV1BrgMqZohluw9dUqJSvmxyQ=s512",
       "description": "Hear a clip, guess the song! Drag scrambled letter tiles into the right order, climb the leaderboard, and build custom quizzes.",
       "isPromotion": false
+    },
+    {
+      "name": "Peek Pod: Moments with Friends",
+      "appId": "com.luantran.peek.android",
+      "link": "https://apps.samsung.com/appquery/appDetail.as?appId=com.luantran.peek.android&source=GBadge_01_9053678_tag&directOpen=true&ads=ddb0e6f9&nonOrgType=fce692ba",
+      "avatar": "https://play-lh.googleusercontent.com/a0nQzMJS4b19E5KhuyJ5dYdPjUFOWinosAJTik5wmv-itCd1cqmfQuEM08k7jxmE8tX20dCwchl0axPtHj3jmA=s512",
+      "description": "Peek Pod puts your closest friends right on your home screen — send photos and videos straight to your pod's widget, no feeds, no likes.",
+      "isPromotion": false
+    },
+    {
+      "name": "Viking Row: Drum Rhythm Game",
+      "appId": "com.luantran.vikingrow.android",
+      "link": "https://apps.samsung.com/appquery/appDetail.as?appId=com.luantran.vikingrow.android&source=GBadge_01_9142299_tag&directOpen=true&ads=ddb0e6f9&nonOrgType=fce692ba",
+      "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/83/70/1c8370a6-e31c-cd5f-981f-d702dbe1fe63/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "description": "Row to a pounding Norse war-drum beat — your camera reads every stroke and your voice scores every chant. Miss the rhythm four times and the voyage ends.",
+      "isPromotion": true
     }
   ],
-  "updated": 1797940545
+  "updated": 1798262384
 }

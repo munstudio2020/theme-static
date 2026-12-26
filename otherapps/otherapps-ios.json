@@ -42,14 +42,6 @@
       "isPromotion": true
     },
     {
-      "name": "Viking Row: Drum Rhythm Game",
-      "appId": 6791913638,
-      "link": "itms-apps://apps.apple.com/us/app/viking-row-drum-rhythm-game/id6791913638",
-      "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/83/70/1c8370a6-e31c-cd5f-981f-d702dbe1fe63/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "description": "Row to a pounding Norse war-drum beat — your camera reads every stroke and your voice scores every chant. Miss the rhythm four times and the voyage ends.",
-      "isPromotion": false
-    },
-    {
       "name": "Kawaii Jigsaw: Cute Puzzles",
       "appId": 6784155957,
       "link": "itms-apps://apps.apple.com/us/app/kawaii-jigsaw-cute-puzzles/id6784155957",
@@ -66,14 +58,6 @@
       "isPromotion": true
     },
     {
-      "name": "Peek Pod: Moments with Friends",
-      "appId": 6777406615,
-      "link": "itms-apps://apps.apple.com/us/app/peek-pod-moments-with-friends/id6777406615",
-      "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/70/01/d97001ed-5372-23af-fa2f-5b950d847e35/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "description": "Peek Pod puts your closest friends right on your home screen — send photos and videos straight to your pod's widget, no feeds, no likes.",
-      "isPromotion": false
-    },
-    {
       "name": "FairyFace: Watch Face Store",
       "appId": 6779118044,
       "link": "itms-apps://apps.apple.com/us/app/fairyface-watch-face-store/id6779118044",
@@ -88,6 +72,14 @@
       "link": "itms-apps://apps.apple.com/app/id6847080556",
       "avatar": "https://munapp.pages.dev/resources/Night-Cam-app-icon.png",
       "description": "A point and shoot flash camera for after dark. Tap anywhere: it picks the night scene, fires the flash and develops every photo like film.",
+      "isPromotion": true
+    },
+    {
+      "name": "Canopy: Plant Care Reminder",
+      "appId": 6850028247,
+      "link": "itms-apps://apps.apple.com/us/app/canopy-plant-care-reminder/id6850028247",
+      "avatar": "https://munapp.pages.dev/resources/Canopy-app-icon.png",
+      "description": "Know which plants need water today. Care schedules for every plant, one daily reminder, and a guide to 456 plants for your climate.",
       "isPromotion": true
     },
     {
@@ -129,7 +121,23 @@
       "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/d6/6a/2ed66a1e-01eb-540e-c431-7d564ad6e98a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "description": "Hear a clip, guess the song! Drag scrambled letter tiles into the right order, climb the leaderboard, and build custom quizzes.",
       "isPromotion": false
+    },
+    {
+      "name": "Peek Pod: Moments with Friends",
+      "appId": 6777406615,
+      "link": "itms-apps://apps.apple.com/us/app/peek-pod-moments-with-friends/id6777406615",
+      "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/70/01/d97001ed-5372-23af-fa2f-5b950d847e35/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "description": "Peek Pod puts your closest friends right on your home screen — send photos and videos straight to your pod's widget, no feeds, no likes.",
+      "isPromotion": false
+    },
+    {
+      "name": "Viking Row: Drum Rhythm Game",
+      "appId": 6791913638,
+      "link": "itms-apps://apps.apple.com/us/app/viking-row-drum-rhythm-game/id6791913638",
+      "avatar": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/83/70/1c8370a6-e31c-cd5f-981f-d702dbe1fe63/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "description": "Row to a pounding Norse war-drum beat — your camera reads every stroke and your voice scores every chant. Miss the rhythm four times and the voyage ends.",
+      "isPromotion": false
     }
   ],
-  "updated": 1797940545
+  "updated": 1798262384
 }
