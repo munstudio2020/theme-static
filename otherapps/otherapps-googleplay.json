@@ -73,6 +73,14 @@
       "isPromotion": true
     },
     {
+      "name": "PurrPDF: Offline PDF Editor",
+      "appId": "com.luantran.offlinepdf",
+      "link": "https://play.google.com/store/apps/details?id=com.luantran.offlinepdf",
+      "avatar": "https://munapp.pages.dev/resources/PurrPDF-app-icon.png",
+      "description": "Read, sign, mark up, scan and combine PDFs on your phone, without internet or an account. Your documents are never uploaded.",
+      "isPromotion": true
+    },
+    {
       "name": "FairyFace: Watch Face Store",
       "appId": "com.luantran.watchface",
       "link": "https://play.google.com/store/apps/details?id=com.luantran.watchface",
@@ -145,5 +153,5 @@
       "isPromotion": true
     }
   ],
-  "updated": 1798262384
+  "updated": 1798558559
 }
