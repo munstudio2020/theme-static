@@ -83,6 +83,14 @@
       "isPromotion": true
     },
     {
+      "name": "PurrPDF: Offline PDF Editor",
+      "appId": 6853055020,
+      "link": "itms-apps://apps.apple.com/us/app/purrpdf-offline-pdf-editor/id6853055020",
+      "avatar": "https://munapp.pages.dev/resources/PurrPDF-app-icon.png",
+      "description": "Read, sign, mark up, scan and combine PDFs on your phone, without internet or an account. Your documents are never uploaded.",
+      "isPromotion": true
+    },
+    {
       "name": "Love Widget: Live Couple Pics",
       "appId": 6755095761,
       "link": "itms-apps://apps.apple.com/app/love-widget-couple-day-count/id6755095761",
